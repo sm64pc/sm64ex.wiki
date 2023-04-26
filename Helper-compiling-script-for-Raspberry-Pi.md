@@ -8,4 +8,4 @@ Contributor [Hyenadae](https://github.com/Hyenadae/) has developed a script that
   * Checks for assets and the existence of the baserom.*.z64;
   * Compiles sm64pc.
 
-The script is included on the master branch but can be downloaded [here](https://raw.githubusercontent.com/sm64pc/sm64pc/master/pisetup.sh).
+The script is included on the master branch but can be downloaded [here](https://raw.githubusercontent.com/sm64pc/sm64ex/nightly/pisetup.sh).
