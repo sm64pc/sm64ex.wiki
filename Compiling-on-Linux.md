@@ -13,6 +13,7 @@ The build system has the following package requirements:
   * libsdl2-dev
   * libglew-dev
   * git
+  * hexdump
 
 ### Debian / Ubuntu - targeting 32 bits
 ```
