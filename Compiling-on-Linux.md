@@ -8,7 +8,7 @@ For each version (jp/us/eu) that you want to build an executable for, put an exi
 
 ## Install build dependencies
 
-The build system has the following package requirements:
+The build system has the following requirements:
   * python3 >= 3.6
   * libsdl2-dev
   * libglew-dev
@@ -17,11 +17,11 @@ The build system has the following package requirements:
 
 ### Debian / Ubuntu - targeting 32 bits
 ```
-sudo apt install build-essential git python3 libglew-dev:i386 libsdl2-dev:i386
+sudo apt install build-essential bsdmainutils git python3 libglew-dev:i386 libsdl2-dev:i386
 ```
 ### Debian / Ubuntu - targeting 64 bits
 ```
-sudo apt install build-essential git python3 libglew-dev libsdl2-dev
+sudo apt install build-essential bsdmainutils git python3 libglew-dev libsdl2-dev
 ```
 ### Fedora - targeting 64 bits
 ```
