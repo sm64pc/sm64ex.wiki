@@ -25,7 +25,7 @@ sudo apt install build-essential bsdmainutils git python3 libglew-dev libsdl2-de
 ```
 ### Fedora - targeting 64 bits
 ```
-sudo dnf install make gcc python3 glew-devel SDL2-devel
+sudo dnf install make gcc gcc-c++ python3 glew-devel SDL2-devel
 ```
 ### Fedora - targeting 32 bits
 ```
